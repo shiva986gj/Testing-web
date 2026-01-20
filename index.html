@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Global Tracking System</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="main">
+  <h1>Global Tracking System</h1>
+  <p class="sub">Track any number or ID worldwide</p>
+
+  <input type="text" id="trackInput" placeholder="Enter Tracking ID or Number">
+  <button onclick="startTracking()">Track Now</button>
+
+  <div id="loader" class="loader hidden"></div>
+
+  <div id="result" class="result hidden">
+    <h2>Tracking Result</h2>
+    <p><b>Status:</b> Active</p>
+    <p><b>Country:</b> India</p>
+    <p><b>State:</b> Bihar</p>
+    <p><b>City:</b> Kishanganj</p>
+    <p><b>Latitude:</b> 26.1025</p>
+    <p><b>Longitude:</b> 87.9551</p>
+
+    <div class="map">
+      <iframe 
+        src="https://maps.google.com/maps?q=26.1025,87.9551&z=12&output=embed">
+      </iframe>
+    </div>
+
+    <p class="note">Last updated: just now</p>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
